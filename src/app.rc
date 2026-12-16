@@ -1,0 +1,45 @@
+#include <windows.h>
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+101 ICON "snipit.ico"
+1 RT_MANIFEST "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,9,1,0
+PRODUCTVERSION 1,9,1,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription","SnipIT screen capture\0"
+   VALUE "FileVersion","1.9.1\0"
+   VALUE "ProductName","SnipIT\0"
+   VALUE "ProductVersion","1.9.1\0"
+   VALUE "OriginalFilename","SnipIT.exe\0"
+   VALUE "LegalCopyright","Copyright (c) 2026 SnipIT contributors\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation",0x0409,1200
+ END
+END
+
+
+#include "resources.h"
+IDD_SHORTCUT DIALOGEX 0, 0, 236, 114
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Change SnipIT shortcut"
+FONT 9, "Segoe UI"
+BEGIN
+ LTEXT "Choose the shortcut that opens a new snip.", -1, 10, 10, 216, 12
+ LTEXT "&Modifiers", -1, 10, 27, 85, 10
+ COMBOBOX IDC_MODIFIERS, 10, 40, 100, 62, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+ LTEXT "&Key", -1, 118, 27, 70, 10
+ COMBOBOX IDC_KEY, 118, 40, 55, 74, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+ PUSHBUTTON "&Use default", IDC_DEFAULT_SHORTCUT, 178, 39, 48, 15, WS_TABSTOP
+ LTEXT "If the combination is unavailable, the old shortcut stays active.", -1, 10, 61, 216, 19
+ DEFPUSHBUTTON "Save", IDOK, 116, 87, 52, 16, WS_TABSTOP
+ PUSHBUTTON "Cancel", IDCANCEL, 174, 87, 52, 16, WS_TABSTOP
+END

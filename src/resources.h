@@ -1,0 +1,5 @@
+#pragma once
+#define IDD_SHORTCUT 102
+#define IDC_MODIFIERS 200
+#define IDC_KEY 201
+#define IDC_DEFAULT_SHORTCUT 202
